@@ -26,6 +26,7 @@ async function callApi(path: string, userId: string, body: Record<string, unknow
   }
   return { isError: false, text };
 }
+
 function createMcpServerForUser(userId: string) {
   const server = new McpServer({ name: "twiggy-genie-mcp", version: "1.0.0" });
 
@@ -170,5 +171,5 @@ app.post("/mcp", async (req, res) => {
   await transport.handleRequest(req, res, req.body);
 });
 
-const PORT = process.env.MCP_PORT || 4002;
-app.listen(PORT, () => console.log(`Twiggy MCP Server listening on http://localhost:${PORT}/mcp`));
+const PORT = Number(process.env.PORT || process.env.MCP_PORT || 4002);
+app.listen(PORT, () => console.log(`Twiggy MCP Server listening on port ${PORT}/mcp`));
