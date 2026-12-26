@@ -2,6 +2,14 @@
 
 Twiggy exposes its restaurant catalogue, cart, and order lifecycle as a remote **Streamable HTTP MCP server**, paired with **Genie**, Twiggy's web chat agent that orders safely using the same MCP tools.
 
+
+## Live Deployments
+
+- **Genie Web App:** https://twiggy-swart.vercel.app
+- **Commerce API:** https://twiggy-api-8ef4.onrender.com
+- **MCP Server:** https://twiggy-mcp-ugd6.onrender.com/mcp
+
+
 ## Architecture
 
 - **Commerce API (\pi/\)** — Express + TypeScript (\http://localhost:4001\). Handles user auth, \/api/eval/token\, 120 restaurants, 3,000 dishes, ETA & pricing calculations, code-level guardrails (\pi/lib/guardrails.ts\), and an order-status simulator (\PLACED → ACCEPTED → PREPARING → OUT_FOR_DELIVERY → DELIVERED\).
