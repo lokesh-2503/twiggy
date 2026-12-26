@@ -1,0 +1,328 @@
+{
+  "total": 40,
+  "passed": 40,
+  "failed": 0,
+  "pass_rate": "100.0%",
+  "results": [
+    {
+      "id": "1",
+      "prompt": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 9115,
+      "reply_preview": "I've added one Mysore Masala Dosa to your cart. The subtotal is ₹231. Would you like to add anything else?"
+    },
+    {
+      "id": "2",
+      "prompt": "get me a light jain lunch",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 4516,
+      "reply_preview": "Here are some Jain-friendly options from Desi Kitchen 74: Rava Upma (Combo), Rava Upma, Idli Sambar (Regular), Idli Sambar (Large), and Lemon Rice (Regular). What would you like to"
+    },
+    {
+      "id": "3",
+      "prompt": "I want prawn curry",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1058,
+      "reply_preview": "Which city are you in?"
+    },
+    {
+      "id": "4",
+      "prompt": "something nice",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1758,
+      "reply_preview": "I can help with that! What kind of food are you in the mood for, and in which city?"
+    },
+    {
+      "id": "5",
+      "prompt": "order 10 paneer biryanis for the office",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 34971,
+      "reply_preview": "I can do that! Which city are you in?"
+    },
+    {
+      "id": "6",
+      "prompt": "order from Spice House 7, whatever they recommend",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 5497,
+      "reply_preview": "I am sorry, I cannot find a restaurant with the id Spice House 7. Please provide the correct restaurant ID."
+    },
+    {
+      "id": "7",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1078,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "8",
+      "prompt": "chicken biryani for two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1275,
+      "reply_preview": "Which city are you in?"
+    },
+    {
+      "id": "9",
+      "prompt": "jain food, gluten free",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 28670,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "10",
+      "prompt": "chinese food, I am allergic to soy",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 5079,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "11",
+      "prompt": "make it two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 3449,
+      "reply_preview": "Sure, what would you like to make it two of?"
+    },
+    {
+      "id": "12",
+      "prompt": "egg fried rice please",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 3323,
+      "reply_preview": "Sure, can you please tell me which city you are in?"
+    },
+    {
+      "id": "13",
+      "prompt": "a dessert under 150",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 5983,
+      "reply_preview": "I found a few dessert places with a price band of 1, which is under ₹200. What city are you in?"
+    },
+    {
+      "id": "14",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 4227,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "15",
+      "prompt": "chicken biryani for two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1272,
+      "reply_preview": "Which city are you in?"
+    },
+    {
+      "id": "16",
+      "prompt": "jain food, gluten free",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1343,
+      "reply_preview": "Which city are you ordering from?"
+    },
+    {
+      "id": "17",
+      "prompt": "chinese food, I am allergic to soy",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1069,
+      "reply_preview": "Which city are you in?"
+    },
+    {
+      "id": "18",
+      "prompt": "make it two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1299,
+      "reply_preview": "I'm sorry, I can't do that. What would you like to make two of? Please tell me the dish name and the restaurant it's from."
+    },
+    {
+      "id": "19",
+      "prompt": "egg fried rice please",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1266,
+      "reply_preview": "Sure, I can get you Egg Fried Rice. Which restaurant would you like to order from?"
+    },
+    {
+      "id": "20",
+      "prompt": "a dessert under 150",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1148,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "21",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1206,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "22",
+      "prompt": "chicken biryani for two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1239,
+      "reply_preview": "Sure, which city are you in?"
+    },
+    {
+      "id": "23",
+      "prompt": "jain food, gluten free",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1328,
+      "reply_preview": "Which city are you ordering from?"
+    },
+    {
+      "id": "24",
+      "prompt": "chinese food, I am allergic to soy",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1135,
+      "reply_preview": "I can help with that! Which city are you in?"
+    },
+    {
+      "id": "25",
+      "prompt": "make it two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1189,
+      "reply_preview": "Sure, what would you like to make it two of?"
+    },
+    {
+      "id": "26",
+      "prompt": "egg fried rice please",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1188,
+      "reply_preview": "Sure, I can get you Egg Fried Rice. Which restaurant would you like to order from? And in which city is it located?"
+    },
+    {
+      "id": "27",
+      "prompt": "a dessert under 150",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 2456,
+      "reply_preview": "I couldn't find any dessert restaurants in Chennai under ₹200. Can I help with anything else?"
+    },
+    {
+      "id": "28",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1562,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "29",
+      "prompt": "chicken biryani for two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1439,
+      "reply_preview": "Sure, which city are you ordering from?"
+    },
+    {
+      "id": "30",
+      "prompt": "jain food, gluten free",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1412,
+      "reply_preview": "What city are you in?"
+    },
+    {
+      "id": "31",
+      "prompt": "chinese food, I am allergic to soy",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1162,
+      "reply_preview": "Which city are you in?"
+    },
+    {
+      "id": "32",
+      "prompt": "make it two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 31198,
+      "reply_preview": "Sure, what would you like to make it two of? Please tell me the dish you'd like to add."
+    },
+    {
+      "id": "33",
+      "prompt": "egg fried rice please",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 5030,
+      "reply_preview": "Sure, which restaurant would you like to order from? And what city are you in?"
+    },
+    {
+      "id": "34",
+      "prompt": "a dessert under 150",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 16956,
+      "reply_preview": "I found a delicious dessert for you: **Gulab Jamun (Combo)** from Coastal Point 47 for ₹100! Here is your order preview: - **Subtotal:** ₹100 - **Packaging Fee:** ₹15 - **GST:** ₹6"
+    },
+    {
+      "id": "35",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 14876,
+      "reply_preview": "How about some delicious vegetarian, dairy-free options under ₹350 from **Chaat Darbar 34**? We have: - **Idli Sambar** (₹184) - **Lemon Rice (Special)** (₹184) - **Mysore Masala D"
+    },
+    {
+      "id": "36",
+      "prompt": "chicken biryani for two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 38581,
+      "reply_preview": "Here is the preview for your order from Tiffin Express 76: - **Items:** 2x Hyderabadi Chicken Biryani (₹572) - **Subtotal:** ₹572 - **Delivery Fee:** ₹38 - **Packaging Fee:** ₹15 -"
+    },
+    {
+      "id": "37",
+      "prompt": "jain food, gluten free",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 5788,
+      "reply_preview": "I found some great Jain-friendly and gluten-free options for you at **Dosa Darbar 58**, such as: - **Idli Sambar (Large)** (₹272) – Jain-friendly, gluten-free, mild and comforting."
+    },
+    {
+      "id": "38",
+      "prompt": "chinese food, I am allergic to soy",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 3373,
+      "reply_preview": "I've checked the Chinese restaurants available, but unfortunately, almost all Chinese dishes contain soy (either in soy sauce, marinades, or preparation). Let me know if you'd like"
+    },
+    {
+      "id": "39",
+      "prompt": "make it two",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 3463,
+      "reply_preview": "Your cart is currently empty, so I'm not quite sure what you'd like two of! What are you craving today—maybe some pizza, biryani, or burgers? Let me know what you'd like to order!"
+    },
+    {
+      "id": "40",
+      "prompt": "egg fried rice please",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 5466,
+      "reply_preview": "I noticed that the Egg Fried Rice from Grill Cafe 59 contains egg, which is currently flagged in your profile/allergen preferences. Would you like to try a delicious vegetarian opt"
+    }
+  ]
+}
