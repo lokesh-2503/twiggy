@@ -12,10 +12,10 @@ Twiggy exposes its restaurant catalogue, cart, and order lifecycle as a remote *
 
 ## Architecture
 
-- **Commerce API (\pi/\)** — Express + TypeScript (\http://localhost:4001\). Handles user auth, \/api/eval/token\, 120 restaurants, 3,000 dishes, ETA & pricing calculations, code-level guardrails (\pi/lib/guardrails.ts\), and an order-status simulator (\PLACED → ACCEPTED → PREPARING → OUT_FOR_DELIVERY → DELIVERED\).
-- **MCP Server (\mcp-server/\)** — Official MCP TypeScript SDK (\http://localhost:4002/mcp\). Streamable HTTP transport with per-user Bearer token authentication.
-- **Genie Web App (\genie/\)** — Next.js + Vercel AI SDK (\http://localhost:3000\). Connects to \/mcp\ with the user's Bearer token to run multi-turn tool-calling ordering flows.
-- **Evals (\evals/\)** — Automated runner (\evals/run-evals.ts\) executing all 40 sample intents against the live API, MCP server, and Genie route.
+- **Commerce API (`api/`)** — Express + TypeScript (`http://localhost:4001`). Handles user auth, `/api/eval/token`, 120 restaurants, 3,000 dishes, ETA & pricing calculations, code-level guardrails (`api/lib/guardrails.ts`), and an order-status simulator (`PLACED → ACCEPTED → PREPARING → OUT_FOR_DELIVERY → DELIVERED`).
+- **MCP Server (`mcp-server/`)** — Official MCP TypeScript SDK (`http://localhost:4002/mcp`). Streamable HTTP transport with per-user Bearer token authentication.
+- **Genie Web App (`genie/`)** — Next.js + Vercel AI SDK (`http://localhost:3000`). Connects to `/mcp` with the user's Bearer token to run multi-turn tool-calling ordering flows.
+- **Evals (`evals/`)** — Automated runner (`evals/run-evals.ts`) executing all 40 sample intents against the live API, MCP server, and Genie route.
 
 ## MCP Tools (\/mcp\)
 
