@@ -57,7 +57,11 @@ export async function POST(req: Request) {
         .reverse()
         .find((s) => s.toolResults && s.toolResults.length > 0);
       if (lastToolStep) {
-        const lastResult = lastToolStep.toolResults[0]?.result;
+        const firstToolResult = lastToolStep.toolResults[0];
+        const lastResult =
+          firstToolResult && "output" in firstToolResult
+            ? firstToolResult.output
+            : (firstToolResult as { result?: unknown })?.result;
         reply = `I checked that for you, and here is the latest result from the store: ${
           typeof lastResult === "string" ? lastResult : JSON.stringify(lastResult)
         }. Would you like me to adjust your order or try another option?`;
