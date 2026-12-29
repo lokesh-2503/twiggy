@@ -9,7 +9,7 @@ const app = express();
 app.use(express.json());
 
 const JWT_SECRET = process.env.JWT_SECRET || "dev-secret-change-in-prod";
-const API_BASE_URL = process.env.API_BASE_URL || "http://localhost:4001";
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || "https://twiggy-api-8ef4.onrender.com";
 
 async function callApi(path: string, userId: string, body: Record<string, unknown> = {}) {
   const res = await fetch(`${API_BASE_URL}${path}`, {

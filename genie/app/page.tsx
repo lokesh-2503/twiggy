@@ -22,7 +22,10 @@ export default function GeniePage() {
   const [orderStatus, setOrderStatus] = useState<string>("IDLE");
 
   async function createTestSession() {
-    const res = await fetch("http://localhost:4001/api/eval/token", {
+    const API_BASE_URL =
+      process.env.NEXT_PUBLIC_API_BASE_URL ||
+      "https://twiggy-api-8ef4.onrender.com";
+    const res = await fetch(`${API_BASE_URL}/api/eval/token`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
